@@ -30,7 +30,7 @@ click Default to reset your modification, then click the "SCAN" button,
 wait for a while, maybe 20 minutes, to let it do auto OC.  
 Once scan is done, click on "Apply" then "Save" to profile 8.
 
-### Get the information
+## Get the information
 You have all prerequirement right now in theory.  
 X1 only write config to disk on close, so close X1,  
 goto Start Menu, Run, type  
