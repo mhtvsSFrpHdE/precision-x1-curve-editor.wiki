@@ -55,4 +55,4 @@ you will know what to copy once you have both file opened.
 Do the same thing for `<index>8</index>`, this is your underclock profile.  
 Copy `<offsets>` lines to `Curve\UnderclockCurve.xml`
 
-Save two files under `Curve` folder, and go to `x1curve.py`.
+Save two files under `Curve` folder, and go to `x1curve.py` Wiki page.
