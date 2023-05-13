@@ -30,6 +30,11 @@ click Default to reset your modification, then click the "SCAN" button,
 wait for a while, maybe 20 minutes, to let it do auto OC.  
 Once scan is done, click on "Apply" then "Save" to profile 8.
 
+## Placeholder
+Save anything to profile 0, if you want more than one profile,  
+save anything to correspond profile slot.  
+The program can only run on already created profile slot.
+
 ## Get the information
 You have all prerequirement right now in theory.  
 X1 only write config to disk on close, so close X1,  
