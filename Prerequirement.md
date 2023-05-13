@@ -23,7 +23,7 @@ the curve will not be saved and will lose if close X1 or click on Load button.
 Also remember the value appears at left bottom corner when a point is dragged to minimum,  
 in my case is `215`. This value is still needed later.
 
-### Underclock
+## Underclock
 After saved stock curve, you can use X1 OC Scanner to get an underclock curve.  
 Switch to another profile for example 8,  
 click Default to reset your modification, then click the "SCAN" button,  
