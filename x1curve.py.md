@@ -12,7 +12,9 @@ follow the comment to fill these variables:
   What max frequency do you want to set  
   You can use this command to get your available frequency:  
   `nvidia-smi -q -d SUPPORTED_CLOCKS > SUPPORTED_CLOCKS.txt`  
-  and find your MHz in created `SUPPORTED_CLOCKS.txt`
+  and find your MHz in created `SUPPORTED_CLOCKS.txt`  
+  **Do not enter any larger than you have**  
+  **x1curve only designed for underclock instead of overclock**
 - `enableUnderclock`  
   To `True` in case you have pasted your curve to `UnderclockCurve.xml`
 - `minClock`  
