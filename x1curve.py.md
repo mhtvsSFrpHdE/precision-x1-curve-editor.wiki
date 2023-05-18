@@ -28,3 +28,17 @@ python x1curve.py
 ```
 Open X1, load your profile to see if you get desired effect.  
 You may also drag "MEMORY" to minimum to save furthermore power.
+
+## Troubleshoot
+
+### Curve is distorted after reboot, target 708, curve is not straight, some frequency is 721
+After [this fix](https://github.com/mhtvsSFrpHdE/precision-x1-curve-editor/commit/2317e5920de3669d99e8469296a190fdcf4605ec), it shouldn't happen.  
+You can also try to fix manually, load profile 9 mentioned in wiki,  
+close X1, open X1, load profile 0 to see if it gets fixed.
+
+If profile 9 is also not a straight line, make sure you make profile 9 in a clean environment.  
+No interferences by other GPU software, not running 3D application, idle status, no boost.
+
+### Line is straight, target 1012 but get 1037
+GPU may try to boost one or two frequency level.  
+You may target 987 to boost 1012.
