@@ -12,6 +12,9 @@ You need to drag all points manually to minimum and save to profile,
 so frequency of your GPU will be saved as `-1987 MHz`, or `-1860 MHz`.  
 Therefore, necessary information are provided to start.
 
+Do this in a clean environment, for example, disable any other software can modify GPU settings,  
+reboot, open X1, do not run other 3D applications (idle states, no boost), then drag points.
+
 <img width="516" src="https://github.com/mhtvsSFrpHdE/precision-x1-curve-editor/assets/10773245/5422bc65-40cd-4eb7-895e-5d18cc804349"/>
 
 It's a tiring job to do, but luckily you only need to do it once.  
