@@ -23,3 +23,32 @@ Otherwise, this is not called underclock and just simply overclock.
 
 Try drag power slider to 90%, so GPU won't use highest few clocks and underclock all time.  
 Alternatively, set a low temperature target could also do similar thing.
+
+## Nvidia P State
+[Nvidia document](https://docs.nvidia.com/gameworks/content/gameworkslibrary/coresdk/nvapi/group__gpupstate.html) mentioned different power states of a GPU.
+```
+            P-States are GPU active/executing performance capability states.
+            They range from P0 to P15, with P0 being the highest performance state,
+            and P15 being the lowest performance state. Each P-State, if available,
+            maps to a performance level. Not all P-States are available on a given system.
+            The definition of each P-States are currently as follow:
+            - P0/P1 - Maximum 3D performance
+            - P2/P3 - Balanced 3D performance-power
+            - P8 - Basic HD video playback
+            - P10 - DVD playback
+            - P12 - Minimum idle power consumption
+```
+By default, when running a 3D application, power state will change to p0.  
+You will notice that you can only reduce memory clock in a range,  
+for example, 5500 to 4500 on 1080 Ti.
+
+User got no control over pstates.  
+However, run a CUDA application at background will change pstate to p2,  
+even if 3D application is running.  
+In this mode, memory clock can down to 4000 to save even more power.
+Core voltage also got reduced a little bit.  
+In P0, when target clock at 708, it will use 0.78V.  
+When it comes to P2, target 708 will use 0.718.
+
+[People on reddit](https://www.reddit.com/r/nvidia/comments/kud4g0/nvidia_cuda_force_p2_state_performance_analysis/) says in this mode,  
+memory clocks will be capped to a lower frequency for accuracy.
