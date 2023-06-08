@@ -13,7 +13,7 @@ it will go back to 1897 or lower to expect temperature to go down to safe range.
 This slider control maximum power (TDP) a graphics card can consume.  
 For example, 1080 Ti at high load can consume 250W,  
 turn down this slider and 1080 Ti will run at 200W or lower,  
-in this case, maximum boost speed is limited.
+in this case, maximum clock speed is limited indirectly.
 
 ### When Power comes to underclock
 While underclock, all frequency are actually overclocked,  
