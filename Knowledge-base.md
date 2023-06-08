@@ -45,10 +45,13 @@ for example, 5500 to 4500 on 1080 Ti.
 User got no control over pstates.  
 However, run a CUDA application at background will change pstate to p2,  
 even if 3D application is running.  
-In this mode, memory clock will down to 4000 to save even more power.
+In this mode, memory clock will down to 4000 and can save even more power.  
 Core voltage also got reduced a little bit.  
 In P0, when target clock at 708, it will use 0.78V.  
-When it comes to P2, target 708 will use 0.718.
+When it comes to P2, target 708 will use 0.718V.
 
 [People on reddit](https://www.reddit.com/r/nvidia/comments/kud4g0/nvidia_cuda_force_p2_state_performance_analysis/) says in this mode,  
 memory clocks will be capped to a lower frequency for accuracy.
+
+You can use [abesada GpuRamDrive v0.8](https://github.com/abesada/GpuRamDrive/releases/tag/v0.8) to create a 1 MB GPU drive,  
+so you can enter P2 state without actually pay performance cost to do CUDA calculation.
