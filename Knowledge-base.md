@@ -45,7 +45,7 @@ for example, 5500 to 4500 on 1080 Ti.
 User got no control over pstates.  
 However, run a CUDA application at background will change pstate to p2,  
 even if 3D application is running.  
-In this mode, memory clock can down to 4000 to save even more power.
+In this mode, memory clock will down to 4000 to save even more power.
 Core voltage also got reduced a little bit.  
 In P0, when target clock at 708, it will use 0.78V.  
 When it comes to P2, target 708 will use 0.718.
