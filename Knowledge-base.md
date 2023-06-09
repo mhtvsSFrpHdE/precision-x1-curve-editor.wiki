@@ -54,6 +54,9 @@ When it comes to P2, target 708 will use 0.718V.
 memory clocks will be capped to a lower frequency for accuracy.
 
 You can use [abesada GpuRamDrive v0.8](https://github.com/abesada/GpuRamDrive/releases/tag/v0.8) to create a 1 MB GPU drive,  
-so you can enter P2 state without actually pay performance cost to do CUDA calculation.
+so you can enter P2 state without actually pay performance cost to do CUDA calculation.  
+To prevent Windows keep asking to format GPU drive on start,  
+set an image file path before `Mount`, format as FAT,  
+`Umount` to save and `Mount` again.
 
 You can use [NVIDIA Power Management](https://forums.guru3d.com/threads/nvidia-power-management-nvpmm-nvidia-power-limit-profile-nvpl-profile.447584) to confirm you're running CUDA P2 state or not.
